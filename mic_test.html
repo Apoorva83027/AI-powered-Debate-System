@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>Mic Test</title></head>
+<body>
+  <h1>AI Debate MIC Test</h1>
+  <button id="testMic">Test Microphone</button>
+  <p id="status"></p>
+  <script>
+    document.getElementById('testMic').onclick = async () => {
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({audio: true});
+        document.getElementById('status').innerHTML = '✅ MIC WORKING! ' + stream.getAudioTracks().length + ' tracks';
+        stream.getTracks().forEach(t => t.stop());
+      } catch(err) {
+        document.getElementById('status').innerHTML = '❌ ' + err.name + ': ' + err.message;
+      }
+    };
+    navigator.mediaDevices.enumerateDevices().then(devs => {
+      const mics = devs.filter(d => d.kind === 'audioinput');
+      document.getElementById('status').innerHTML += `<br>Mics found: ${mics.length}`;
+      mics.forEach((mic, i) => document.getElementById('status').innerHTML += `<br>${i}: ${mic.label || 'Unnamed'}`);
+    });
+  </script>
+</body>
+</html>
+

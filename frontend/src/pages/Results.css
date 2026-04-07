@@ -1,0 +1,160 @@
+.results-page { padding-bottom: 60px; }
+
+.results-loading {
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  height: 60vh; gap: 16px; color: var(--text-2);
+}
+
+.results-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  padding-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--text-2);
+  transition: color var(--transition);
+}
+.back-link:hover { color: var(--text); }
+
+/* ── Topic card ───────────────────────────────────────────────── */
+.results-topic-card {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+}
+.results-topic-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-3);
+  margin-bottom: 8px;
+}
+.results-topic {
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+.results-meta { display: flex; align-items: center; gap: 12px; }
+.results-date { font-size: 0.82rem; color: var(--text-3); }
+
+/* ── Winner banner ────────────────────────────────────────────── */
+.winner-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 28px;
+  border-radius: var(--radius-lg);
+  border: 2px solid;
+}
+.winner-label {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+/* ── Section ──────────────────────────────────────────────────── */
+.results-section {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+.results-section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-2);
+  margin-bottom: 16px;
+}
+.results-text {
+  color: var(--text);
+  font-size: 0.93rem;
+  line-height: 1.7;
+}
+
+.feedback-section {
+  border-color: rgba(34,211,168,0.2);
+  background: rgba(34,211,168,0.04);
+}
+.feedback-section .results-section-title { color: var(--success); }
+
+/* ── Score bars ───────────────────────────────────────────────── */
+.score-bars { display: flex; flex-direction: column; gap: 16px; }
+.score-bar-row { display: flex; flex-direction: column; gap: 6px; }
+.score-bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.score-bar-track {
+  height: 8px;
+  background: var(--surface-2);
+  border-radius: 100px;
+  overflow: hidden;
+}
+.score-bar-fill {
+  height: 100%;
+  border-radius: 100px;
+  transition: width 1s cubic-bezier(0.4,0,0.2,1);
+}
+
+/* ── No result card ───────────────────────────────────────────── */
+.no-result-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 48px;
+  background: var(--bg-2);
+  border: 1px dashed var(--border-2);
+  border-radius: var(--radius-lg);
+  color: var(--text-2);
+}
+
+/* ── Chat transcript ──────────────────────────────────────────── */
+.results-chat {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.rc-msg { padding: 12px 16px; border-radius: var(--radius); }
+.rc-msg.user { background: rgba(108,99,255,0.08); border: 1px solid rgba(108,99,255,0.15); }
+.rc-msg.ai   { background: var(--surface); border: 1px solid var(--border); }
+.rc-sender {
+  display: flex; align-items: center; gap: 5px;
+  font-size: 0.75rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--text-3); margin-bottom: 6px;
+}
+.rc-msg.user .rc-sender { color: var(--accent-2); }
+.rc-content { font-size: 0.88rem; line-height: 1.65; }
+
+/* ── CTA ──────────────────────────────────────────────────────── */
+.results-cta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 8px 0;
+}
