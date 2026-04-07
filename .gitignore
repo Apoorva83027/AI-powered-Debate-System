@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Backend builds
+backend/__pycache__/
+backend/venv/
+backend/debate.db*
+backend/migrations/versions/
+
+# Frontend builds and node_modules
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/dist/
+
+# Dependencies
+Pipfile.lock
+poetry.lock
+
+# Migrations (keep schema.sql)
+backend/migrations/0*.py
+
