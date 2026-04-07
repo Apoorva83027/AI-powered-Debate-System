@@ -1,4 +1,4 @@
-# AI Debate System 🚀
+<img width="1919" height="1079" alt="Screenshot 2026-03-30 100719" src="https://github.com/user-attachments/assets/804ed1b8-d06e-47d5-a48d-9e3d3f8ed2d0" /># AI Debate System 🚀
 
 AI-powered debate platform with real-time voice, LLMs, and evaluation.
 
@@ -143,4 +143,36 @@ MIT
 - [FastAPI](https://fastapi.tiangolo.com/)
 - [Hugging Face Transformers](https://huggingface.co/)
 - [React](https://reactjs.org/)
+
+**USER Interface Results**
+
+**Register page :**                      
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-30 100757" src="https://github.com/user-attachments/assets/850eb3b2-4b77-4040-9534-d89c748ad117" 
+
+**Login Page :**
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-30 100719" src="https://github.com/user-attachments/assets/927d1add-650d-4fca-9d4c-6a5fc519efba" />
+
+**User Dashboard :**
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-30 100921" src="https://github.com/user-attachments/assets/c754c706-ffc9-4873-99a7-dcba4c860fac" />
+
+**TopicSelection Page :**
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-30 101008" src="https://github.com/user-attachments/assets/3ba0bb24-4067-4261-bc71-a059a1274fc8" />
+
+**DebateSession page :** with sample Debate
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-30 101533" src="https://github.com/user-attachments/assets/b6855a8a-63f2-42ad-8343-9ad379fff1af" />
+
+**Winner \Result Page :**
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-30 101800" src="https://github.com/user-attachments/assets/5e4261dc-e821-40ce-8343-dd3a05b85eda" />
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-30 101909" src="https://github.com/user-attachments/assets/e6c7d13a-a682-4f23-a2dd-0c1018036651" />
+
+**Dashboard after Updateing the Debate**
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-30 102050" src="https://github.com/user-attachments/assets/cfc0be26-2bfa-4b31-9fbe-0ee39fdbbd02" />
 
